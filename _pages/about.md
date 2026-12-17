@@ -31,7 +31,7 @@ I am a Ph.D. student in Computer Science at the [University of Illinois Chicago]
 
 I received my B.Eng. in Automation (Control & Robotics) from [Zhejiang University](https://www.zju.edu.cn/english/)'s [Chu Kochen Honors College](http://ckc.zju.edu.cn/ckcen/), where I worked with Prof. [Qi Ye](https://person.zju.edu.cn/en/yeqi) on dexterous robotic manipulation.
 
-My research explores how **AI agents can recursively improve their own memory, harnesses, and self-evolution mechanisms**. I study how **autonomous exploration and verifiable feedback** help agents accumulate reusable knowledge and skills that guide subsequent exploration and task solving. Recent work includes [**RSIAgent**](https://aetherlabsai.github.io/RSIAgent/) for recursive exploration, [**CoEvoSkills**](https://zhang-henry.github.io/CoEvoSkills/) for skill evolution, and [**Agentic Commerce World**](https://shichengf.github.io/ACWorld/) for evaluating agents in auditable environments.
+My research focuses on **advancing AI agents**, from foundation-model **post-training** to **memory and skills**, **agent harnesses**, and **recursive self-improvement (RSI)** mechanisms. I study how **autonomous exploration and verifiable feedback** help agents accumulate reusable knowledge and skills that guide subsequent exploration and task solving. Recent work includes [**CorVer**](https://arxiv.org/abs/2605.29648) for process rewards in factual-QA post-training, [**RSIAgent**](https://aetherlabsai.github.io/RSIAgent/) for recursive exploration, [**CoEvoSkills**](https://zhang-henry.github.io/CoEvoSkills/) for skill evolution, and [**Agentic Commerce World**](https://shichengf.github.io/ACWorld/) for evaluating agents in auditable environments.
 
 I welcome research discussions and collaborations. Please feel free to reach out by email.
 
@@ -51,7 +51,7 @@ I welcome research discussions and collaborations. Please feel free to reach out
           </div>
           <p class="card-text text-muted small">Research Scientist Intern</p>
         </div>
-        <p class="experience-recognition small"><strong><a href="https://huggingface.co/papers/date/2026-09-15">Hugging Face Daily Papers #6</a></strong> <span class="text-muted">(Sep 15, 2026)</span><br><strong><a href="https://mp.weixin.qq.com/s/bg0tkvHsKTZ88uBNKUdVTQ">Headline feature in Synced (机器之心), an AI news outlet</a></strong>.</p>
+        <p class="experience-recognition small"><strong><a href="https://huggingface.co/papers/date/2026-09-15">Hugging Face Daily Papers #6</a></strong> <span class="text-muted">(Sep 15, 2026)</span><br><strong><a href="https://github.com/AetherLabsAI/RSIAgent">600+ GitHub stars</a></strong><br><strong><a href="https://mp.weixin.qq.com/s/bg0tkvHsKTZ88uBNKUdVTQ">Headline feature in Synced (机器之心), an AI news outlet</a></strong>.</p>
       </div>
       <div class="experience-work">
         <p><strong><a href="https://aetherlabsai.github.io/RSIAgent/">RSIAgent</a></strong> combines <strong>autonomous exploration and iterative memory refinement</strong>, using verified experience from each round to guide the next. Built on open-source GLM-5.3 and Kimi-K3, it surpasses <strong>GPT-6 Astra</strong> in reported partial-credit scores on OSWorld&nbsp;2.0 (<strong>78.98 vs. 72.60</strong>) and Agents'&nbsp;Last&nbsp;Exam, Near-term (<strong>84.82 vs. 82.26</strong>).</p>
@@ -75,7 +75,7 @@ I welcome research discussions and collaborations. Please feel free to reach out
           <h5 class="card-title"><a href="https://www.uic.edu/">University of Illinois Chicago</a></h5>
           <span class="text-muted small">Aug 2025 – Present</span>
         </div>
-        <p class="card-text"><strong>Ph.D. in Computer Science</strong></p>
+        <p class="card-text"><strong>Ph.D. in Computer Science</strong> (expected graduation: May 2028)</p>
         <p class="card-text small">
           Advised by Prof. <a href="https://scholar.google.com/citations?user=D0lL1r0AAAAJ&hl=en">Philip S. Yu</a> · Research in Recursive Self-improvement of AI Agents and Causal Representation Learning
         </p>

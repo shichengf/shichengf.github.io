@@ -5,7 +5,7 @@ cv:
   location: Chicago, Illinois
   image: ""
   summary: >-
-    Ph.D. student at the University of Illinois Chicago studying how **AI agents can recursively improve their own memory, harnesses, and self-evolution mechanisms**.
+    Ph.D. student at the University of Illinois Chicago whose research focuses on **advancing AI agents**, from foundation-model **post-training** to **memory and skills**, **agent harnesses**, and **recursive self-improvement (RSI)** mechanisms.
     **First author papers: [ICML 2026](https://arxiv.org/abs/2601.21135); [NeurIPS 2026](https://arxiv.org/abs/2605.05524); [ICLR 2027](https://arxiv.org/abs/2605.29648); [COLM 2026](https://arxiv.org/abs/2604.01687)**.
 
   social_networks:
@@ -24,6 +24,7 @@ cv:
         start_date: 2025-08
         end_date: present
         highlights:
+          - "Expected graduation: May 2028"
           - "Advisor: Prof. Philip S. Yu"
           - "Collaborator: Prof. Kun Zhang, Carnegie Mellon University"
           - "Research: Recursive Self-improvement of AI Agents and Causal Representation Learning"
@@ -47,7 +48,7 @@ cv:
         end_date: present
         summary: Research on self-evolving agents through autonomous exploration, verification, and persistent memory.
         highlights:
-          - "RSIAgent combines autonomous exploration with iterative memory refinement, using verified experience from each round to guide the next. [Project page](https://aetherlabsai.github.io/RSIAgent/)."
+          - "RSIAgent combines autonomous exploration with iterative memory refinement, using verified experience from each round to guide the next. [Project page](https://aetherlabsai.github.io/RSIAgent/); **[600+ GitHub stars](https://github.com/AetherLabsAI/RSIAgent)**."
           - "Built on open-source GLM-5.3 and Kimi-K3, RSIAgent surpasses GPT-6 Astra in the paper's reported partial-credit scores: 78.98 vs. 72.60 on OSWorld 2.0 and 84.82 vs. 82.26 on Agents' Last Exam (Near-term)."
           - "**[Hugging Face Daily Papers #6](https://huggingface.co/papers/date/2026-09-15)** (Sep 15, 2026); **[Headline feature in Synced (机器之心), an AI news outlet](https://mp.weixin.qq.com/s/bg0tkvHsKTZ88uBNKUdVTQ)**."
 
@@ -116,7 +117,7 @@ cv:
         url: https://arxiv.org/abs/2609.15364
         summary: >-
           Agents autonomously propose tasks, act, verify outcomes, and retain reusable experience in memory to guide broad-then-deep exploration. This RSI loop lets open-source GLM-5.3 and Kimi-K3 surpass GPT-6 Astra in partial-credit scores on OSWorld 2.0 (78.98 vs. 72.60) and Agents' Last Exam (84.82 vs. 82.26).
-          **[Hugging Face Daily Papers #6](https://huggingface.co/papers/date/2026-09-15)** (Sep 15, 2026); **[Headline feature in Synced (机器之心), an AI news outlet](https://mp.weixin.qq.com/s/bg0tkvHsKTZ88uBNKUdVTQ)**.
+          **[600+ GitHub stars](https://github.com/AetherLabsAI/RSIAgent)**; **[Hugging Face Daily Papers #6](https://huggingface.co/papers/date/2026-09-15)** (Sep 15, 2026); **[Headline feature in Synced (机器之心), an AI news outlet](https://mp.weixin.qq.com/s/bg0tkvHsKTZ88uBNKUdVTQ)**.
 
       - title: "Agentic Commerce World: An Auditable and Verifiable Environment for Vibe Commerce"
         authors:
@@ -154,6 +155,8 @@ cv:
         publisher: Conference on Language Modeling (COLM)
         releaseDate: 2026
         url: https://arxiv.org/abs/2604.01687
+        summary: >-
+          **[183 citations](https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5321000736173982076,6275050340248868865,13651066088623225056,3763266073676455062,1619642224126481718,4854187987437156706)** on Google Scholar.
 
       - title: "TRACE: Trajectory Recovery for Continuous Mechanism Evolution in Causal Representation Learning"
         authors:
@@ -197,6 +200,52 @@ cv:
         url: https://arxiv.org/abs/2605.29648
         summary: >-
           Corpus co-occurrence yields sentence-level rewards that improve all 30 factual-QA settings and beat four RL baselines in 17 of 20 comparisons. Full training is 5.5–10.4× faster, averaged over Qwen3-4B and Qwen3-8B.
+
+      - title: "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research"
+        authors:
+          - Xinyu Ye
+          - Kaiwen Xiong
+          - Haoqin Tu
+          - Siwei Han
+          - …
+          - Shicheng Fan
+          - et al.
+        publisher: Preprint (Dec 2026)
+        releaseDate: 2026
+        url: https://arxiv.org/abs/2612.12838
+
+      - title: "PhyRubric: Rubric-Grounded Diagnostic Evaluation of Physical Commonsense in Text-to-Video Generation"
+        authors:
+          - Huiyi Chen
+          - Weitai Kang
+          - Shicheng Fan
+          - Xinshuo Wang
+          - Zhixiang Shen
+          - Yan Yan
+          - Philip S. Yu
+          - Baoxin Li
+        publisher: Preprint (Nov 2026)
+        releaseDate: 2026
+        url: https://arxiv.org/abs/2611.13576
+
+      - title: "Skill++: Towards Lifelong Agents via Routing-Aware Skill Refinement"
+        authors:
+          - Hanrong Zhang
+          - Minghao Liang
+          - Jiawei Wu
+          - Yankai Chen
+          - Shicheng Fan
+          - Zhiwei Liu
+          - Enze Ma
+          - Junwei Yuan
+          - Tianyi Wang
+          - Dehai Min
+          - Kening Zheng
+          - Xue Liu
+          - Philip S. Yu
+        publisher: Preprint (Oct 2026)
+        releaseDate: 2026
+        url: https://arxiv.org/abs/2611.00544
 
       - title: "Paying for Honesty Without Knowing the Truth: Reputation-Penalty Design for LLM Marketplace Agents"
         authors:
