@@ -1,0 +1,47 @@
+metadata:
+  last_updated: '2026-12-17'
+papers:
+  Mk-thxsAAAAJ:0EnyYjriUFMC:
+    citations: 0
+    title: 'RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research'
+    year: '2026'
+  Mk-thxsAAAAJ:2osOgNQ5qMEC:
+    citations: 183
+    title: 'Coevoskills: Self-evolving agent skills via co-evolutionary verification'
+    year: '2026'
+  Mk-thxsAAAAJ:IjCSPb-OGe4C:
+    citations: 0
+    title: 'Scaling LLM Agent Learning with Data Synthesis: A Comprehensive Survey'
+    year: '2026'
+  Mk-thxsAAAAJ:LkGwnXOMwfcC:
+    citations: 1
+    title: 'Skill++: Towards Lifelong Agents via Routing-Aware Skill Refinement'
+    year: '2026'
+  Mk-thxsAAAAJ:UeHWp8X0CEIC:
+    citations: 1
+    title: 'Beyond Math and Code: Lightweight Corpus-Grounded Process Supervision for Factual Question Answering'
+    year: '2026'
+  Mk-thxsAAAAJ:W7OEmFMy1HYC:
+    citations: 4
+    title: 'Agentic commerce world: An auditable and verifiable environment for vibe commerce'
+    year: '2026'
+  Mk-thxsAAAAJ:WF5omc3nYNoC:
+    citations: 12
+    title: 'RSIAgent: Autonomous Exploration for Recursive Self-improvement in New Environments'
+    year: '2026'
+  Mk-thxsAAAAJ:Y0pCki6q_DkC:
+    citations: 1
+    title: 'Paying for honesty without knowing the truth: Reputation-penalty design for llm marketplace agents'
+    year: '2026'
+  Mk-thxsAAAAJ:d1gkVwhDpl0C:
+    citations: 5
+    title: 'TRACE: Trajectory Recovery for Continuous Mechanism Evolution in Causal Representation Learning'
+    year: '2026'
+  Mk-thxsAAAAJ:hqOjcs7Dif8C:
+    citations: 1
+    title: 'PhyRubric: Rubric-Grounded Diagnostic Evaluation of Physical Commonsense in Text-to-Video Generation'
+    year: '2026'
+  Mk-thxsAAAAJ:qjMakFHDy7sC:
+    citations: 0
+    title: 'MOSAIC: Module Discovery via Sparse Additive Identifiable Causal Learning for Scientific Time Series'
+    year: '2026'

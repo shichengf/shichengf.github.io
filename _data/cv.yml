@@ -41,6 +41,15 @@ cv:
           - Chu Kochen Honors College
           - "**Outstanding Graduate**"
 
+      - institution: University of Cambridge
+        location: Cambridge, United Kingdom
+        url: https://www.cam.ac.uk/
+        area: AI & ML Summer Program
+        studyType: Short-term Exchange
+        date: "2023"
+        highlights:
+          - "**Outstanding Student**"
+
     Experience:
       - company: Aether AI
         position: Research Scientist Intern (part-time)
@@ -48,7 +57,7 @@ cv:
         end_date: present
         summary: Research on self-evolving agents through autonomous exploration, verification, and persistent memory.
         highlights:
-          - "RSIAgent combines autonomous exploration with iterative memory refinement, using verified experience from each round to guide the next. [Project page](https://aetherlabsai.github.io/RSIAgent/); **[600+ GitHub stars](https://github.com/AetherLabsAI/RSIAgent)**."
+          - "RSIAgent combines autonomous exploration with iterative memory refinement, using verified experience from each round to guide the next. [Project page](https://aetherlabsai.github.io/RSIAgent/). [![RSIAgent GitHub stars](https://img.shields.io/github/stars/AetherLabsAI/RSIAgent?style=social)](https://github.com/AetherLabsAI/RSIAgent)"
           - "Built on open-source GLM-5.3 and Kimi-K3, RSIAgent surpasses GPT-6 Astra in the paper's reported partial-credit scores: 78.98 vs. 72.60 on OSWorld 2.0 and 84.82 vs. 82.26 on Agents' Last Exam (Near-term)."
           - "**[Hugging Face Daily Papers #6](https://huggingface.co/papers/date/2026-09-15)** (Sep 15, 2026); **[Headline feature in Synced (机器之心), an AI news outlet](https://mp.weixin.qq.com/s/bg0tkvHsKTZ88uBNKUdVTQ)**."
 
@@ -79,6 +88,13 @@ cv:
       - bullet: "**[Fidelity](https://www.fidelity.com/)**: [Agentic Commerce World](https://arxiv.org/abs/2608.02441), Sep 2026."
       - bullet: "**[Visa](https://corporate.visa.com/)**: [Agentic Commerce World](https://arxiv.org/abs/2608.02441), Sep 2026."
       - bullet: "**[Alibaba](https://www.alibabagroup.com/)**: [CoEvoSkills](https://arxiv.org/abs/2604.01687), Jun 2026."
+
+    Awards:
+      - title: "Asian Supercomputing Challenge (ASC): National Second Prize"
+        date: "2024"
+
+      - title: "ACM-China International Parallel Computing Challenge (IPCC): National Second Prize"
+        date: "2022"
 
     Skills:
       - name: Programming
@@ -117,7 +133,7 @@ cv:
         url: https://arxiv.org/abs/2609.15364
         summary: >-
           Agents autonomously propose tasks, act, verify outcomes, and retain reusable experience in memory to guide broad-then-deep exploration. This RSI loop lets open-source GLM-5.3 and Kimi-K3 surpass GPT-6 Astra in partial-credit scores on OSWorld 2.0 (78.98 vs. 72.60) and Agents' Last Exam (84.82 vs. 82.26).
-          **[600+ GitHub stars](https://github.com/AetherLabsAI/RSIAgent)**; **[Hugging Face Daily Papers #6](https://huggingface.co/papers/date/2026-09-15)** (Sep 15, 2026); **[Headline feature in Synced (机器之心), an AI news outlet](https://mp.weixin.qq.com/s/bg0tkvHsKTZ88uBNKUdVTQ)**.
+          [![RSIAgent GitHub stars](https://img.shields.io/github/stars/AetherLabsAI/RSIAgent?style=social)](https://github.com/AetherLabsAI/RSIAgent) **[Hugging Face Daily Papers #6](https://huggingface.co/papers/date/2026-09-15)** (Sep 15, 2026); **[Headline feature in Synced (机器之心), an AI news outlet](https://mp.weixin.qq.com/s/bg0tkvHsKTZ88uBNKUdVTQ)**.
 
       - title: "Agentic Commerce World: An Auditable and Verifiable Environment for Vibe Commerce"
         authors:
@@ -156,7 +172,7 @@ cv:
         releaseDate: 2026
         url: https://arxiv.org/abs/2604.01687
         summary: >-
-          **[183 citations](https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5321000736173982076,6275050340248868865,13651066088623225056,3763266073676455062,1619642224126481718,4854187987437156706)** on Google Scholar.
+          [![CoEvoSkills Google Scholar citations](https://img.shields.io/badge/dynamic/yaml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fshichengf%2Fshichengf.github.io%2Fmain%2F_data%2Fcitations.yml&query=%24.papers%5B%27Mk-thxsAAAAJ%3A2osOgNQ5qMEC%27%5D.citations&label=scholar&logo=googlescholar&color=4285F4&labelColor=beige)](https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5321000736173982076,6275050340248868865,13651066088623225056,3763266073676455062,1619642224126481718,4854187987437156706)
 
       - title: "TRACE: Trajectory Recovery for Continuous Mechanism Evolution in Causal Representation Learning"
         authors:

@@ -51,7 +51,7 @@ I welcome research discussions and collaborations. Please feel free to reach out
           </div>
           <p class="card-text text-muted small">Research Scientist Intern</p>
         </div>
-        <p class="experience-recognition small"><strong><a href="https://huggingface.co/papers/date/2026-09-15">Hugging Face Daily Papers #6</a></strong> <span class="text-muted">(Sep 15, 2026)</span><br><strong><a href="https://github.com/AetherLabsAI/RSIAgent">600+ GitHub stars</a></strong><br><strong><a href="https://mp.weixin.qq.com/s/bg0tkvHsKTZ88uBNKUdVTQ">Headline feature in Synced (机器之心), an AI news outlet</a></strong>.</p>
+        <p class="experience-recognition small"><strong><a href="https://huggingface.co/papers/date/2026-09-15">Hugging Face Daily Papers #6</a></strong> <span class="text-muted">(Sep 15, 2026)</span><br><a href="https://github.com/AetherLabsAI/RSIAgent"><img src="https://img.shields.io/github/stars/AetherLabsAI/RSIAgent?style=social" alt="RSIAgent GitHub stars" class="align-text-bottom"></a><br><strong><a href="https://mp.weixin.qq.com/s/bg0tkvHsKTZ88uBNKUdVTQ">Headline feature in Synced (机器之心), an AI news outlet</a></strong>.</p>
       </div>
       <div class="experience-work">
         <p><strong><a href="https://aetherlabsai.github.io/RSIAgent/">RSIAgent</a></strong> combines <strong>autonomous exploration and iterative memory refinement</strong>, using verified experience from each round to guide the next. Built on open-source GLM-5.3 and Kimi-K3, it surpasses <strong>GPT-6 Astra</strong> in reported partial-credit scores on OSWorld&nbsp;2.0 (<strong>78.98 vs. 72.60</strong>) and Agents'&nbsp;Last&nbsp;Exam, Near-term (<strong>84.82 vs. 82.26</strong>).</p>

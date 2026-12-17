@@ -1,0 +1,44 @@
+name: Update citations
+
+# Refreshes the Google Scholar citation counts in _data/citations.yml once a
+# week and redeploys the site when they change. GitHub star counts need no job:
+# they are live shields.io badges.
+
+on:
+  schedule:
+    - cron: "17 9 * * 1" # Mondays 09:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch citation counts
+        run: |
+          python -m pip install --quiet pyyaml
+          python bin/update_citations.py
+      - name: Commit and redeploy if counts changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- _data/citations.yml; then
+            echo "Citation counts unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _data/citations.yml
+          git commit -m "Update Google Scholar citation counts"
+          git push
+          # Pushes made with GITHUB_TOKEN do not trigger other workflows, so start the deploy explicitly.
+          gh workflow run deploy.yml --ref "${GITHUB_REF_NAME}"
