@@ -25,7 +25,7 @@ latest_posts:
 
 <link rel="stylesheet" href="{{ '/assets/css/cards.css' | relative_url }}?v=10">
 
-**First author papers: [ICML 2026](https://arxiv.org/abs/2601.21135); [NeurIPS 2026](https://arxiv.org/abs/2605.05524); [COLM 2026](https://arxiv.org/abs/2604.01687)**
+**First author papers: [ICML 2026](https://arxiv.org/abs/2601.21135); [NeurIPS 2026](https://arxiv.org/abs/2605.05524); [ICLR 2027](https://arxiv.org/abs/2605.29648); [COLM 2026](https://arxiv.org/abs/2604.01687)**
 
 I am a Ph.D. student in Computer Science at the [University of Illinois Chicago](https://www.uic.edu/), advised by Prof. [Philip S. Yu](https://scholar.google.com/citations?user=D0lL1r0AAAAJ&hl=en). I work closely with Prof. [Kun Zhang](https://www.cmu.edu/dietrich/philosophy/people/faculty/zhang.html) at Carnegie Mellon University and have been a part-time Research Scientist Intern at [**Aether AI**](https://aetherlabs.ai/) since August 2026.
 
