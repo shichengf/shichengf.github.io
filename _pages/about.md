@@ -109,7 +109,7 @@ I welcome research discussions and collaborations. Please feel free to reach out
 </div>
 
 <h2>
-  <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
+  <a href="{{ '/news/' | relative_url }}" style="color: inherit">News</a>
 </h2>
 
 <div class="about-news">
@@ -117,7 +117,7 @@ I welcome research discussions and collaborations. Please feel free to reach out
 </div>
 
 <h2>
-  <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
+  <a href="{{ '/publications/' | relative_url }}" style="color: inherit">Selected Publications</a>
 </h2>
 
 <div class="about-selected-papers">
