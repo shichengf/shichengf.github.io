@@ -1,6 +1,5 @@
 .education-card,
 .talk-row,
-.reviewer-row,
 .news-row,
 .publications ol.bibliography > li {
   border: 1px solid var(--global-divider-color);
@@ -39,7 +38,6 @@
 }
 
 .talk-list,
-.reviewer-list,
 .news-list {
   width: 100%;
 }
@@ -92,7 +90,6 @@
 }
 
 .talk-row,
-.reviewer-row,
 .news-row {
   display: flex;
   align-items: center;
@@ -119,12 +116,8 @@
   font-size: 1.02rem;
 }
 
-.reviewer-row {
-  align-items: baseline;
-}
-
 /* Body text, not the theme color: these labels are not links. <strong> carries the weight. */
-.reviewer-year,
+
 .news-date {
   flex: 0 0 64px;
   margin-right: 1rem;
@@ -339,12 +332,12 @@
     height: 24px;
   }
 
-  .reviewer-row,
+  
   .news-row {
     display: block;
   }
 
-  .reviewer-year,
+  
   .news-date {
     display: block;
     margin-right: 0;
