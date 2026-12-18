@@ -42,7 +42,7 @@ cv:
           - "**Outstanding Graduate**"
 
       - institution: University of Cambridge
-        location: Cambridge, United Kingdom
+        location: Cambridge, UK
         url: https://www.cam.ac.uk/
         area: AI & ML Summer Program
         studyType: Short-term Exchange
@@ -88,6 +88,9 @@ cv:
       - bullet: "**[Fidelity](https://www.fidelity.com/)**: [Agentic Commerce World](https://arxiv.org/abs/2608.02441), Sep 2026."
       - bullet: "**[Visa](https://corporate.visa.com/)**: [Agentic Commerce World](https://arxiv.org/abs/2608.02441), Sep 2026."
       - bullet: "**[Alibaba](https://www.alibabagroup.com/)**: [CoEvoSkills](https://arxiv.org/abs/2604.01687), Jun 2026."
+
+    Reviewer:
+      - bullet: "**2026**: NeurIPS · ICLR · KDD · ACM Computing Surveys (CSUR)"
 
     Awards:
       - title: "Asian Supercomputing Challenge (ASC): National Second Prize"

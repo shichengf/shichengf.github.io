@@ -9,11 +9,11 @@ profile:
   image: prof_pic.jpg
   image_circular: false
 
-selected_papers: true
+selected_papers: false # rendered in the page body so Invited Talks can follow it
 social: true
 
 announcements:
-  enabled: true
+  enabled: false # rendered in the page body; scrollable and limit below still apply
   scrollable: true
   limit: 4
 
@@ -108,6 +108,22 @@ I welcome research discussions and collaborations. Please feel free to reach out
 
 </div>
 
+<h2>
+  <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
+</h2>
+
+<div class="about-news">
+{% include news.liquid limit=true %}
+</div>
+
+<h2>
+  <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
+</h2>
+
+<div class="about-selected-papers">
+{% include selected_papers.liquid %}
+</div>
+
 ## Invited Talks
 
 <div class="talk-list">
@@ -146,14 +162,5 @@ I welcome research discussions and collaborations. Please feel free to reach out
       <strong><a href="https://arxiv.org/abs/2604.01687">CoEvoSkills</a></strong>
       <div class="text-muted small">Invited talk at <a href="https://www.alibabagroup.com/">Alibaba</a>, Jun 2026</div>
     </div>
-  </div>
-</div>
-
-## Reviewer
-
-<div class="reviewer-list">
-  <div class="reviewer-row">
-    <strong class="reviewer-year">2026</strong>
-    <span>NeurIPS · ICLR · KDD · ACM Computing Surveys (CSUR)</span>
   </div>
 </div>

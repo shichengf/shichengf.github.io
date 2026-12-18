@@ -26,3 +26,9 @@
 @use "tabs";
 @use "teachings";
 @use "typograms";
+
+// CV page: the date-badge rows are <li> elements that still showed a list
+// bullet beside each badge; hide it.
+.cv .list-group-item {
+  list-style: none;
+}
