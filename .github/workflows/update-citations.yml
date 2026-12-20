@@ -1,12 +1,12 @@
 name: Update citations
 
 # Refreshes the Google Scholar citation counts in _data/citations.yml once a
-# week and redeploys the site when they change. GitHub star counts need no job:
+# day and redeploys the site when they change. GitHub star counts need no job:
 # they are live shields.io badges.
 
 on:
   schedule:
-    - cron: "17 9 * * 1" # Mondays 09:17 UTC
+    - cron: "17 9 * * *" # daily, 09:17 UTC (03:17 in Chicago)
   workflow_dispatch:
 
 permissions:
